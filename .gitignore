@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env
+Registros/
+*.sqlite3*
+*.exe
+valvulas_tmp/
+slprj/
+*.slxc
+*.asv
+*.slx.autosave
